@@ -11,3 +11,9 @@ Por padrão o módulo irá trazer uma configuração pré-definida, desmarque a 
 
 ![Configuração _ (24)](https://user-images.githubusercontent.com/1786389/144877111-5445ca4b-3b86-461b-b428-0a1d7f44a2db.png)
 
+### Informação Importante
+Mesmo que não permita uma compra como anonimo/convidado, você deve deixar o checkout iniciado como anonimo
+
+![Configuração-_-25-](https://user-images.githubusercontent.com/1786389/144877786-74003ab5-db0f-48fa-9a52-9bc7a7aaf169.png)
+
+Caso não queira deixar o cliente prosseguir como anonimo/convidado, basta configurar a guia de "comportamento para clientes anonimos" como não.
